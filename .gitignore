@@ -1,0 +1,74 @@
+# --- Python & Virtual Environment ---
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# --- Environment & Credentials ---
+.env
+.env.*
+apikeys.json
+config.json
+secrets.json
+
+# --- LangChain Cache / Vector Stores ---
+*.faiss
+*.pkl
+*.bin
+*.npy
+*.npz
+index/
+chroma_db/
+vectorstore/
+*.db
+*.sqlite
+
+# --- Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints/
+
+# --- Logs & Outputs ---
+*.log
+logs/
+output/
+outputs/
+*.jsonl
+*.csv
+
+# --- Build & Dist Directories ---
+build/
+dist/
+*.egg-info/
+
+# --- IDE & Editor Files ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Node / Frontend (if any web UI) ---
+node_modules/
+package-lock.json
+
+# --- Model Files ---
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# --- Temporary / Cache Files ---
+__cache__/
+.cache/
+.tmp/
+temp/
+tmp/
